@@ -24,5 +24,7 @@ void main() {
         if (map.containsKey("carlos")) {
             System.out.println("achamos o carai do carlos");
             System.out.println("sua nota e  " + aluno.nota);
+
+            System.out.println("quero ver se apareceu");
         }
 }
