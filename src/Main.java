@@ -26,5 +26,6 @@ void main() {
             System.out.println("sua nota e  " + aluno.nota);
 
             System.out.println("quero ver se apareceu");
+            System.out.println("sl tio");
         }
 }
