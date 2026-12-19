@@ -20,10 +20,13 @@ void main() {
     }
         System.out.println(map);
 
+    System.out.println("Digite o nome do aluno que deseja buscar: ");
+    String nomeBusca = sc.nextLine();
 
-        if (map.containsKey("carlos")) {
-            System.out.println("achamos o carai do carlos");
-            System.out.println("sua nota e  " + aluno.nota);
+
+        if (map.containsKey(nomeBusca)) {
+            System.out.println("achamos o " + nomeBusca);
+            System.out.println("sua nota e  " + map.get(nomeBusca));
 
             System.out.println("quero ver se apareceu");
             System.out.println("sl tio");
