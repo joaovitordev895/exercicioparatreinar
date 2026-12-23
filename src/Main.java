@@ -14,6 +14,12 @@ void main() {
         aluno.nota=sc.nextInt();
         sc.nextLine();
 
+        if (aluno.nota >= 6){
+            System.out.println("O aluno " + aluno.nome + " foi aprovado com nota " + aluno.nota);
+        }else {
+            System.out.println("O aluno " + aluno.nome + " foi reprovado com nota " + aluno.nota);
+        }
+
         map.put(aluno.nome,aluno.nota);
 
 
