@@ -39,5 +39,6 @@ void main() {
             System.out.println("testando a branch");
 
             System.out.println("desfazendo um commit");
+            System.out.println("desfazendo outro commit");
         }
 }
